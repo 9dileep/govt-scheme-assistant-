@@ -1,0 +1,26 @@
+# ─── Core ───
+streamlit>=1.32.0
+python-dotenv>=1.0.0
+
+# ─── Language Detection & Translation ───
+langdetect>=1.0.9
+deep-translator>=1.11.4
+# Alternative: googletrans==4.0.0-rc1
+
+# ─── Embeddings (Semantic Search) ───
+sentence-transformers>=2.6.0
+
+# ─── Vector Database (choose one) ───
+chromadb>=0.4.22          # recommended
+# faiss-cpu>=1.7.4        # alternative
+
+# ─── LLM APIs (optional — at least one recommended) ───
+openai>=1.12.0            # for GPT-3.5/GPT-4
+google-generativeai>=0.4.0  # for Gemini
+
+# ─── Document Processing ───
+pypdf>=4.1.0
+
+# ─── Utilities ───
+numpy>=1.24.0
+pandas>=2.0.0
